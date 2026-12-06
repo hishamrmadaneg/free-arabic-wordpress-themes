@@ -1,0 +1,46 @@
+/*
+Theme Name: Misho Store Pro
+Description: تجاوزات RTL لقالب ميشو ستور برو — القالب مصمم RTL-first، وهذا الملف يضمن اتجاهًا صحيحًا كاملًا للعربية.
+Version: 1.0
+Text Domain: misho-store-pro
+*/
+
+/* RTL-first: القالب مبني على خصائص منطقية (margin-inline / padding-inline / inset-inline)
+   في style.css، وهذا الملف يعالج الحالات التي تحتاج قلبًا صريحًا. */
+
+body { direction: rtl; text-align: right; unicode-bidi: embed; }
+
+/* قلب اتجاه الأسهم والعناصر الأيقونية */
+.hero-prev { inset-inline-start: 14px; }
+.hero-next { inset-inline-end: 14px; }
+
+/* القوائم والتنقل */
+.primary-nav ul { flex-direction: row; }
+.widget ul, .site-footer ul { padding-right: 0; padding-left: 0; }
+
+/* شريط البحث: زر البحث على الطرف الأيسر في RTL */
+.header-search input[type="search"] { border-radius: 0 10px 10px 0; border-inline-end: none; }
+.header-search button { border-radius: 10px 0 0 10px; }
+
+/* ملاحظة الدفع عند الاستلام: الشريط الملون على اليمين */
+.cod-note { border-inline-start: 4px solid #FF6B1A; border-inline-end: none; }
+
+/* النجوم والتقييمات من اليمين */
+.testimonial-card .stars { direction: ltr; unicode-bidi: isolate; text-align: right; }
+
+/* الأرقام والأسعار تبقى LTR داخل النص العربي */
+.price, .product-price, .hero-price, .offer-discount { direction: ltr; unicode-bidi: isolate; text-align: right; }
+.price del, .product-price del { direction: ltr; }
+
+/* التعليقات والنماذج */
+.comment-form input, .comment-form textarea,
+.contact-form input, .contact-form textarea { text-align: right; }
+
+/* زر واتساب العائم على اليسار في RTL (inset-inline-start = اليسار) */
+.whatsapp-float { inset-inline-start: 22px; inset-inline-end: auto; }
+.back-to-top { inset-inline-end: 22px; inset-inline-start: auto; }
+
+/* WooCommerce: قلب اتجاه الأسهم والتنقل داخل المتجر */
+.woocommerce .woocommerce-breadcrumb { text-align: right; }
+.woocommerce ul.products { direction: rtl; }
+.woocommerce div.product .summary { text-align: right; }

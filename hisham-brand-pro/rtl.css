@@ -1,0 +1,35 @@
+/*
+Theme Name: Hisham Brand Pro
+Description: RTL overrides — the theme is RTL-first; this file carries the explicit right-to-left adjustments for Arabic.
+Version: 1.0
+Text Domain: hisham-brand-pro
+*/
+
+/* The theme is written RTL-first (logical properties throughout).
+   This file is loaded automatically by WordPress when is_rtl() is true,
+   and holds the remaining directional overrides. */
+
+body { direction: rtl; text-align: right; font-family: 'Tajawal', 'IBM Plex Sans Arabic', system-ui, sans-serif; }
+
+ul, ol { padding-right: 1.4em; padding-left: 0; }
+blockquote { border-right: 4px solid #C9A227; border-left: 0; }
+
+.main-nav ul { flex-direction: row; }
+.timeline { padding-right: 1.5rem; padding-left: 0; }
+.timeline::before { right: 7px; left: auto; }
+.timeline-item { padding: 0 1.6rem 2rem 0; }
+.timeline-item::before { right: -1.5rem; left: auto; }
+
+.alignright { float: right; margin: 0 0 1rem 1rem; }
+.alignleft { float: left; margin: 0 1rem 1rem 0; }
+
+.back-to-top { right: 22px; left: auto; }
+.testimonial-track { direction: rtl; }
+.slider-nav button { transform: scaleX(-1); }
+
+/* Forms and search align to the right in RTL */
+input[type="search"], input[type="text"], input[type="email"], input[type="tel"], textarea { text-align: right; }
+
+/* Pagination / navigation arrows point the RTL way */
+.post-navigation .nav-previous a::before { content: "← "; }
+.post-navigation .nav-next a::after { content: " →"; }

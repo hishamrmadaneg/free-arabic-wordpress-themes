@@ -1,0 +1,65 @@
+/*
+Theme Name: Ward Store
+Description: RTL stylesheet for Ward Store — overrides for right-to-left languages.
+Text Domain: ward-store
+*/
+
+/* ============================================================
+   WARD STORE — rtl.css
+   WordPress loads this automatically when is_rtl() is true.
+   Base styles in style.css are already written RTL-first
+   (logical properties), so this file fine-tunes anything
+   that still needs explicit direction handling.
+   ============================================================ */
+
+body {
+    direction: rtl;
+    unicode-bidi: embed;
+    text-align: right;
+}
+
+/* Header */
+.main-nav ul { flex-direction: row; }
+.header-search input { padding: .5rem 1rem .5rem 2.4rem; }
+.header-search button { inset-inline-end: auto; inset-inline-start: .4rem; }
+
+/* Hero */
+.hero-inner { direction: rtl; }
+.hero-card { transform: rotate(-2deg); }
+.hero-badge-float { inset-inline-start: auto; inset-inline-end: -14px; }
+
+/* Product cards */
+.product-badges { inset-inline-start: auto; inset-inline-end: .7rem; }
+.price del { margin-inline-end: 0; margin-inline-start: .4rem; }
+
+/* Lists and forms */
+ul, ol { padding-inline-start: 0; padding-inline-end: 1.4em; }
+input[type="search"], input[type="text"], input[type="email"], textarea { text-align: right; }
+
+/* Pagination / breadcrumbs */
+.woocommerce .woocommerce-breadcrumb { text-align: right; }
+
+/* Widgets */
+.widget ul { padding-inline-start: 0; }
+
+/* Comments */
+.comment-list { padding-inline-start: 0; }
+.comment .avatar { float: right; margin-left: 1rem; margin-right: 0; }
+
+/* Footer */
+.footer-widgets { text-align: right; }
+.footer-bottom { direction: rtl; }
+
+/* Back-to-top stays on the inline-end (left in RTL) */
+.back-to-top { inset-inline-end: 24px; }
+
+/* Star ratings read right-to-left */
+.star-rating { direction: rtl; }
+
+/* FAQ chevron flips with direction */
+.faq-q .faq-icon { transform: scaleX(-1); }
+
+/* WooCommerce notices and tables */
+.woocommerce table.shop_table { text-align: right; }
+.woocommerce .col2-set .col-1, .woocommerce .col2-set .col-2 { float: right; }
+.woocommerce .col2-set .col-2 { float: left; }

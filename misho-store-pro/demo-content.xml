@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Misho Store Pro — Demo Content (WXR 1.2)
+     Import: Tools → Import → WordPress → choose this file → Run Importer → Import Attachments.
+     Contains: 3 pages (Home / Shop / Contact), 8 sample products in EGP,
+     3 offers, 4 blog posts, product categories + offer categories, and a nav menu.
+     All content is demo content for display purposes only. -->
+<rss version="2.0"
+    xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+    <title>Misho Store Pro — Demo</title>
+    <link>https://example.com</link>
+    <description>محتوى تجريبي لقالب ميشو ستور برو</description>
+    <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <language>ar</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    <wp:base_site_url>https://example.com</wp:base_site_url>
+    <wp:base_blog_url>https://example.com</wp:base_blog_url>
+    <wp:author>
+        <wp:author_id>1</wp:author_id>
+        <wp:author_login><![CDATA[admin]]></wp:author_login>
+        <wp:author_email><![CDATA[hisham0rmadan@gmail.com]]></wp:author_email>
+        <wp:author_display_name><![CDATA[Hisham Ramadan]]></wp:author_display_name>
+        <wp:author_first_name><![CDATA[Hisham]]></wp:author_first_name>
+        <wp:author_last_name><![CDATA[Ramadan]]></wp:author_last_name>
+    </wp:author>
+
+    <!-- Categories (posts) -->
+    <wp:category>
+        <wp:term_id>1</wp:term_id>
+        <wp:category_nicename>news</wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[أخبار المتجر]]></wp:cat_name>
+    </wp:category>
+    <wp:category>
+        <wp:term_id>2</wp:term_id>
+        <wp:category_nicename>tips</wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[نصائح الشراء]]></wp:cat_name>
+    </wp:category>
+
+    <!-- Product categories -->
+    <wp:term>
+        <wp:term_id>10</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>phones</wp:term_slug>
+        <wp:term_name><![CDATA[هواتف ذكية]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>11</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>accessories</wp:term_slug>
+        <wp:term_name><![CDATA[إكسسوارات]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>12</wp:term_id>
+        <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+        <wp:term_slug>audio</wp:term_slug>
+        <wp:term_name><![CDATA[سماعات]]></wp:term_name>
+    </wp:term>
+
+    <!-- Offer categories -->
+    <wp:term>
+        <wp:term_id>20</wp:term_id>
+        <wp:term_taxonomy>offer_category</wp:term_taxonomy>
+        <wp:term_slug>phones-offers</wp:term_slug>
+        <wp:term_name><![CDATA[عروض الهواتف]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>21</wp:term_id>
+        <wp:term_taxonomy>offer_category</wp:term_taxonomy>
+        <wp:term_slug>accessories-offers</wp:term_slug>
+        <wp:term_name><![CDATA[عروض الإكسسوارات]]></wp:term_name>
+    </wp:term>
+
+    <!-- ================= PAGES ================= -->
+    <item>
+        <title>الرئيسية</title>
+        <link>https://example.com/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?page_id=1</guid>
+        <description></description>
+        <content:encoded><![CDATA[مرحبًا بك في ميشو ستور — أحدث الهواتف والإكسسوارات الأصلية بأفضل الأسعار، مع الدفع عند الاستلام.]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>1</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[home]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[page]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+    <item>
+        <title>المتجر</title>
+        <link>https://example.com/shop/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?page_id=2</guid>
+        <description></description>
+        <content:encoded><![CDATA[[products limit="12" columns="4"]]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>2</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[shop]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[page]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+    <item>
+        <title>تواصل معنا</title>
+        <link>https://example.com/contact/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?page_id=3</guid>
+        <description></description>
+        <content:encoded><![CDATA[راسلنا في أي وقت — نرد خلال يوم عمل واحد. الدفع عند الاستلام، والشحن بسعر ثابت 50 جنيه خلال 2–3 أيام عمل. واتساب: https://wa.me/201002204213 — البريد: hisham0rmadan@gmail.com]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>3</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[contact]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[page]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <!-- ================= PRODUCTS (8, EGP) ================= -->
+    <item>
+        <title>هاتف ذكي برو — 256 جيجا</title>
+        <link>https://example.com/product/smartphone-pro-256/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=10</guid>
+        <description></description>
+        <content:encoded><![CDATA[هاتف ذكي بشاشة كبيرة وكاميرا عالية الدقة وبطارية تدوم طوال اليوم. منتج أصلي 100% بضمان حقيقي، والدفع عند الاستلام متاح.]]></content:encoded>
+        <excerpt:encoded><![CDATA[أحدث هاتف ذكي بمواصفات قوية وسعر منافس.]]></excerpt:encoded>
+        <wp:post_id>10</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[smartphone-pro-256]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[product]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="phones"><![CDATA[هواتف ذكية]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[54999]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[49999]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[49999]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_visibility]]></wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>هاتف ذكي إس — 128 جيجا</title>
+        <link>https://example.com/product/smartphone-s-128/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=11</guid>
+        <description></description>
+        <content:encoded><![CDATA[هاتف عملي بأداء سريع وكاميرا ممتازة وسعر مناسب — خيار ذكي لمن يريد هاتفًا قويًا بدون تكلفة زائدة.]]></content:encoded>
+        <excerpt:encoded><![CDATA[هاتف عملي بأداء سريع وسعر مناسب.]]></excerpt:encoded>
+        <wp:post_id>11</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[smartphone-s-128]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[product]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="phones"><![CDATA[هواتف ذكية]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[42999]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[38999]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[38999]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_visibility]]></wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>هاتف اقتصادي نوت — 128 جيجا</title>
+        <link>https://example.com/product/budget-note-128/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=12</guid>
+        <description></description>
+        <content:encoded><![CDATA[هاتف اقتصادي ببطارية قوية وشاشة واضحة — مناسب للاستخدام اليومي والدراسة والعمل.]]></content:encoded>
+        <excerpt:encoded><![CDATA[هاتف اقتصادي ببطارية قوية وسعر في المتناول.]]></excerpt:encoded>
+        <wp:post_id>12</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[budget-note-128]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[product]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="phones"><![CDATA[هواتف ذكية]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[12499]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[11499]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[11499]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_visibility]]></wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>سماعات لاسلكية برو</title>
+        <link>https://example.com/product/wireless-earbuds-pro/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=13</guid>
+        <description></description>
+        <content:encoded><![CDATA[سماعات لاسلكية بصوت نقي وعزل ضوضاء وبطارية تدوم طوال اليوم مع علبة شحن سريع.]]></content:encoded>
+        <excerpt:encoded><![CDATA[صوت نقي وعزل ضوضاء وبطارية تدوم طوال اليوم.]]></excerpt:encoded>
+        <wp:post_id>13</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[wireless-earbuds-pro]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[product]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="audio"><![CDATA[سماعات]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[2499]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[1899]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[1899]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_visibility]]></wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>ساعة ذكية فيت</title>
+        <link>https://example.com/product/smartwatch-fit/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=14</guid>
+        <description></description>
+        <content:encoded><![CDATA[ساعة ذكية لتتبع النشاط الرياضي ونبض القلب والنوم، مع شاشة واضحة وبطارية قوية.]]></content:encoded>
+        <excerpt:encoded><![CDATA[تتبع رياضي وصحي طوال اليوم.]]></excerpt:encoded>
+        <wp:post_id>14</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[smartwatch-fit]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[product]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="accessories"><![CDATA[إكسسوارات]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[3199]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_sale_price]]></wp:meta_key><wp:meta_value><![CDATA[2499]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[2499]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_visibility]]></wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>جراب حماية شفاف</title>
+        <link>https://example.com/product/clear-case/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=15</guid>
+        <description></description>
+        <content:encoded><![CDATA[جراب حماية شفاف مقاوم للصدمات والخدوش، يحافظ على شكل هاتفك الأصلي.]]></content:encoded>
+        <excerpt:encoded><![CDATA[حماية شفافة مقاومة للصدمات.]]></excerpt:encoded>
+        <wp:post_id>15</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[clear-case]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[product]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="accessories"><![CDATA[إكسسوارات]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[299]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[299]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_visibility]]></wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>واقي شاشة زجاجي</title>
+        <link>https://example.com/product/glass-screen-protector/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=16</guid>
+        <description></description>
+        <content:encoded><![CDATA[واقي شاشة زجاجي مقوى يحمي شاشة هاتفك من الكسر والخدوش مع وضوح كامل للمس.]]></content:encoded>
+        <excerpt:encoded><![CDATA[حماية زجاجية مقواة للشاشة.]]></excerpt:encoded>
+        <wp:post_id>16</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[glass-screen-protector]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[product]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="accessories"><![CDATA[إكسسوارات]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[199]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[199]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_visibility]]></wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>شاحن سريع 25 واط</title>
+        <link>https://example.com/product/fast-charger-25w/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=17</guid>
+        <description></description>
+        <content:encoded><![CDATA[شاحن سريع بقدرة 25 واط مع كابل مرفق — يشحن هاتفك بسرعة وأمان مع حماية من الحرارة الزائدة.]]></content:encoded>
+        <excerpt:encoded><![CDATA[شحن سريع وآمن بقدرة 25 واط.]]></excerpt:encoded>
+        <wp:post_id>17</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[fast-charger-25w]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[product]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="accessories"><![CDATA[إكسسوارات]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[499]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[499]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_visibility]]></wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <!-- ================= OFFERS (3) ================= -->
+    <item>
+        <title>خصم على الهواتف الذكية</title>
+        <link>https://example.com/offer/phones-discount/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=offer&#038;p=20</guid>
+        <description></description>
+        <content:encoded><![CDATA[خصم 15% على كل الهواتف الذكية لفترة محدودة — الكمية محدودة، والدفع عند الاستلام متاح.]]></content:encoded>
+        <excerpt:encoded><![CDATA[خصم 15% على كل الهواتف الذكية.]]></excerpt:encoded>
+        <wp:post_id>20</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[phones-discount]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[offer]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="offer_category" nicename="phones-offers"><![CDATA[عروض الهواتف]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_misho_offer_discount]]></wp:meta_key><wp:meta_value><![CDATA[15]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_misho_offer_expiry]]></wp:meta_key><wp:meta_value><![CDATA[2027-01-05]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_misho_offer_featured]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>عرض الإكسسوارات</title>
+        <link>https://example.com/offer/accessories-offer/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=offer&#038;p=21</guid>
+        <description></description>
+        <content:encoded><![CDATA[خصم 20% على الإكسسوارات: جرابات، واقيات شاشة، شواحن، وكابلات أصلية.]]></content:encoded>
+        <excerpt:encoded><![CDATA[خصم 20% على كل الإكسسوارات.]]></excerpt:encoded>
+        <wp:post_id>21</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[accessories-offer]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[offer]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="offer_category" nicename="accessories-offers"><![CDATA[عروض الإكسسوارات]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_misho_offer_discount]]></wp:meta_key><wp:meta_value><![CDATA[20]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_misho_offer_expiry]]></wp:meta_key><wp:meta_value><![CDATA[2027-01-05]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_misho_offer_featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>تخفيضات نهاية الأسبوع</title>
+        <link>https://example.com/offer/weekend-sale/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=offer&#038;p=22</guid>
+        <description></description>
+        <content:encoded><![CDATA[خصم 10% على تشكيلة مختارة من المنتجات في نهاية الأسبوع فقط.]]></content:encoded>
+        <excerpt:encoded><![CDATA[خصم 10% في نهاية الأسبوع.]]></excerpt:encoded>
+        <wp:post_id>22</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[weekend-sale]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[offer]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="offer_category" nicename="phones-offers"><![CDATA[عروض الهواتف]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_misho_offer_discount]]></wp:meta_key><wp:meta_value><![CDATA[10]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_misho_offer_expiry]]></wp:meta_key><wp:meta_value><![CDATA[2027-01-05]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_misho_offer_featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <!-- ================= BLOG POSTS (4) ================= -->
+    <item>
+        <title>كيف تختار هاتفك الجديد؟ 5 نقاط قبل الشراء</title>
+        <link>https://example.com/choose-your-phone/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=30</guid>
+        <description></description>
+        <content:encoded><![CDATA[قبل أن تشتري هاتفًا جديدًا، حدد ميزانيتك أولًا، ثم قارن بين البطارية والكاميرا والمساحة. لا تدفع مقابل مزايا لن تستخدمها، وتأكد أن الهاتف أصلي وبضمان حقيقي، واسأل عن الدفع عند الاستلام وشروط الإرجاع قبل الطلب.]]></content:encoded>
+        <excerpt:encoded><![CDATA[5 نقاط مهمة تساعدك تختار الهاتف المناسب لميزانيتك واحتياجك.]]></excerpt:encoded>
+        <wp:post_id>30</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[open]]></wp:ping_status>
+        <wp:post_name><![CDATA[choose-your-phone]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="category" nicename="tips"><![CDATA[نصائح الشراء]]></category>
+    </item>
+    <item>
+        <title>الدفع عند الاستلام: كيف يعمل ولماذا نفضّله؟</title>
+        <link>https://example.com/cash-on-delivery/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=31</guid>
+        <description></description>
+        <content:encoded><![CDATA[الدفع عند الاستلام يعني أنك تطلب الآن وتدفع فقط عندما يصل طلبك إلى بابك. لا تحتاج بطاقة بنكية، ولا تدفع أي مبلغ مقدمًا. عند الاستلام، افحص طلبك أولًا ثم ادفع — بهذه البساطة.]]></content:encoded>
+        <excerpt:encoded><![CDATA[اطلب الآن وادفع عند الاستلام — بدون بطاقة بنكية وبدون دفع مقدم.]]></excerpt:encoded>
+        <wp:post_id>31</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[open]]></wp:ping_status>
+        <wp:post_name><![CDATA[cash-on-delivery]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="category" nicename="news"><![CDATA[أخبار المتجر]]></category>
+    </item>
+    <item>
+        <title>5 إكسسوارات لا غنى عنها لهاتفك</title>
+        <link>https://example.com/must-have-accessories/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=32</guid>
+        <description></description>
+        <content:encoded><![CDATA[جراب حماية قوي، واقي شاشة زجاجي، شاحن سريع، كابل احتياطي، وسماعات جيدة — خمس قطع بسيطة تحمي هاتفك وتجعل استخدامه أسهل كل يوم. اختر دائمًا القطع الأصلية حتى لو كان سعرها أعلى قليلًا، لأنها تحافظ على جهازك لفترة أطول.]]></content:encoded>
+        <excerpt:encoded><![CDATA[خمس قطع بسيطة تحمي هاتفك وتسهّل استخدامك اليومي.]]></excerpt:encoded>
+        <wp:post_id>32</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[open]]></wp:ping_status>
+        <wp:post_name><![CDATA[must-have-accessories]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="category" nicename="tips"><![CDATA[نصائح الشراء]]></category>
+    </item>
+    <item>
+        <title>كيف تحافظ على بطارية هاتفك أطول فترة ممكنة؟</title>
+        <link>https://example.com/battery-tips/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=33</guid>
+        <description></description>
+        <content:encoded><![CDATA[استخدم الشاحن الأصلي، وتجنب الشحن الكامل والتفريغ الكامل باستمرار، وخفف سطوع الشاشة، وأغلق التطبيقات التي تعمل في الخلفية دون حاجة. عادات بسيطة كهذه تطيل عمر البطارية شهورًا إضافية.]]></content:encoded>
+        <excerpt:encoded><![CDATA[عادات بسيطة تطيل عمر بطارية هاتفك شهورًا إضافية.]]></excerpt:encoded>
+        <wp:post_id>33</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[open]]></wp:comment_status>
+        <wp:ping_status><![CDATA[open]]></wp:ping_status>
+        <wp:post_name><![CDATA[battery-tips]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="category" nicename="tips"><![CDATA[نصائح الشراء]]></category>
+    </item>
+
+    <!-- ================= NAV MENU ================= -->
+    <wp:term>
+        <wp:term_id>30</wp:term_id>
+        <wp:term_taxonomy>nav_menu</wp:term_taxonomy>
+        <wp:term_slug>main-menu</wp:term_slug>
+        <wp:term_name><![CDATA[القائمة الرئيسية]]></wp:term_name>
+    </wp:term>
+    <item>
+        <title>الرئيسية</title>
+        <link>https://example.com/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=40</guid>
+        <description></description>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>40</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[40]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>1</wp:menu_order>
+        <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>المتجر</title>
+        <link>https://example.com/shop/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=41</guid>
+        <description></description>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>41</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[41]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>2</wp:menu_order>
+        <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[2]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+        <title>تواصل معنا</title>
+        <link>https://example.com/contact/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=42</guid>
+        <description></description>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>42</wp:post_id>
+        <wp:post_date><![CDATA[2026-12-06 00:00:00]]></wp:post_date>
+        <wp:post_date_gmt><![CDATA[2026-12-05 22:00:00]]></wp:post_date_gmt>
+        <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+        <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+        <wp:post_name><![CDATA[42]]></wp:post_name>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>3</wp:menu_order>
+        <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+        <wp:post_password><![CDATA[]]></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[3]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+    </item>
+</channel>
+</rss>

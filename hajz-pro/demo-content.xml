@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Hajz Pro — ملف المحتوى التجريبي (WXR 1.2) -->
+<!-- الاستيراد: لوحة التحكم ← أدوات ← استيراد ← ووردبريس ← اختر هذا الملف -->
+<!-- أو من خيارات حجز برو (المظهر ← خيارات حجز برو) اضغط «تثبيت المحتوى التجريبي» -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>عيادة الشفاء</title>
+	<link>https://example.com</link>
+	<description>عيادة ومركز طبي — محتوى تجريبي لقالب حجز برو</description>
+	<pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+	<language>ar</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
+	<wp:author><wp:author_id>1</wp:author_id><wp:author_login>admin</wp:author_login><wp:author_email>admin@example.com</wp:author_email><wp:author_display_name><![CDATA[admin]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+	<wp:category><wp:term_id>1</wp:term_id><wp:category_nicename>health-tips</wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[نصائح صحية]]></wp:cat_name></wp:category>
+	<wp:term><wp:term_id>2</wp:term_id><wp:term_taxonomy>specialty</wp:term_taxonomy><wp:term_slug>internal</wp:term_slug><wp:term_name><![CDATA[الباطنية]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>3</wp:term_id><wp:term_taxonomy>specialty</wp:term_taxonomy><wp:term_slug>dentistry</wp:term_slug><wp:term_name><![CDATA[طب الأسنان]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>4</wp:term_id><wp:term_taxonomy>specialty</wp:term_taxonomy><wp:term_slug>pediatrics</wp:term_slug><wp:term_name><![CDATA[طب الأطفال]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>5</wp:term_id><wp:term_taxonomy>specialty</wp:term_taxonomy><wp:term_slug>ophthalmology</wp:term_slug><wp:term_name><![CDATA[العيون]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>6</wp:term_id><wp:term_taxonomy>specialty</wp:term_taxonomy><wp:term_slug>physiotherapy</wp:term_slug><wp:term_name><![CDATA[العلاج الطبيعي]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>7</wp:term_id><wp:term_taxonomy>specialty</wp:term_taxonomy><wp:term_slug>dermatology</wp:term_slug><wp:term_name><![CDATA[الجلدية]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>8</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug>main-menu</wp:term_slug><wp:term_name><![CDATA[القائمة الرئيسية]]></wp:term_name></wp:term>
+	<generator>https://wordpress.org/?v=6.5</generator>
+
+	<item>
+		<title>الرئيسية</title><link>https://example.com/home/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?page_id=1</guid>
+		<description></description><content:encoded><![CDATA[مرحباً بك في عيادة الشفاء — احجز موعدك الطبي بسهولة وفي دقائق.]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>1</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>home</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title>الخدمات</title><link>https://example.com/services/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?page_id=2</guid>
+		<description></description><content:encoded><![CDATA[تعرف على خدماتنا الطبية الشاملة وأسعارها.]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>2</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>services</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title>الأطباء</title><link>https://example.com/doctors/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?page_id=3</guid>
+		<description></description><content:encoded><![CDATA[تعرف على فريقنا الطبي وخبراته.]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>3</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>doctors</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title>الحجز</title><link>https://example.com/booking/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?page_id=4</guid>
+		<description></description><content:encoded><![CDATA[احجز موعدك الطبي في خطوات بسيطة.]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>4</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>booking</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-booking.php]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>اتصل بنا</title><link>https://example.com/contact/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?page_id=5</guid>
+		<description></description><content:encoded><![CDATA[يسعدنا تواصلك معنا في أي وقت. راسلنا عبر واتساب أو البريد الإلكتروني وسنرد عليك سريعاً.]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>5</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>contact</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+	</item>
+
+	<item>
+		<title>كشف عام</title><link>https://example.com/service/general-checkup/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=service&#038;p=6</guid>
+		<description></description><content:encoded><![CDATA[فحص طبي شامل مع قياس العلامات الحيوية ومراجعة التاريخ المرضي وخطة علاج واضحة.]]></content:encoded>
+		<excerpt:encoded><![CDATA[فحص طبي شامل مع قياس العلامات الحيوية ومراجعة التاريخ المرضي.]]></excerpt:encoded>
+		<wp:post_id>6</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>general-checkup</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>service</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="internal"><![CDATA[الباطنية]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_duration</wp:meta_key><wp:meta_value><![CDATA[30]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_price</wp:meta_key><wp:meta_value><![CDATA[200]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>تنظيف الأسنان</title><link>https://example.com/service/teeth-cleaning/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=service&#038;p=7</guid>
+		<description></description><content:encoded><![CDATA[تنظيف وتلميع الأسنان وإزالة الجير مع فحص شامل للثة والأسنان.]]></content:encoded>
+		<excerpt:encoded><![CDATA[تنظيف وتلميع الأسنان وإزالة الجير مع فحص شامل للثة.]]></excerpt:encoded>
+		<wp:post_id>7</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>teeth-cleaning</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>service</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="dentistry"><![CDATA[طب الأسنان]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_duration</wp:meta_key><wp:meta_value><![CDATA[45]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_price</wp:meta_key><wp:meta_value><![CDATA[350]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>متابعة الأطفال</title><link>https://example.com/service/child-followup/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=service&#038;p=8</guid>
+		<description></description><content:encoded><![CDATA[متابعة نمو الطفل وتطعيماته وصحته العامة مع إرشادات التغذية للأهل.]]></content:encoded>
+		<excerpt:encoded><![CDATA[متابعة نمو الطفل وتطعيماته وصحته العامة.]]></excerpt:encoded>
+		<wp:post_id>8</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>child-followup</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>service</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="pediatrics"><![CDATA[طب الأطفال]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_duration</wp:meta_key><wp:meta_value><![CDATA[30]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_price</wp:meta_key><wp:meta_value><![CDATA[250]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>فحص النظر</title><link>https://example.com/service/eye-exam/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=service&#038;p=9</guid>
+		<description></description><content:encoded><![CDATA[فحص شامل للنظر وقياس حدة الإبصار وكشف مبكر لأمراض العيون.]]></content:encoded>
+		<excerpt:encoded><![CDATA[فحص شامل للنظر وقياس حدة الإبصار.]]></excerpt:encoded>
+		<wp:post_id>9</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>eye-exam</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>service</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="ophthalmology"><![CDATA[العيون]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_duration</wp:meta_key><wp:meta_value><![CDATA[30]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_price</wp:meta_key><wp:meta_value><![CDATA[300]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>جلسة علاج طبيعي</title><link>https://example.com/service/physiotherapy-session/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=service&#038;p=10</guid>
+		<description></description><content:encoded><![CDATA[جلسة تأهيل وعلاج طبيعي لآلام الظهر والمفاصل والإصابات الرياضية.]]></content:encoded>
+		<excerpt:encoded><![CDATA[جلسة تأهيل وعلاج طبيعي لآلام الظهر والمفاصل.]]></excerpt:encoded>
+		<wp:post_id>10</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>physiotherapy-session</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>service</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="physiotherapy"><![CDATA[العلاج الطبيعي]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_duration</wp:meta_key><wp:meta_value><![CDATA[45]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_price</wp:meta_key><wp:meta_value><![CDATA[300]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>استشارة جلدية</title><link>https://example.com/service/skin-consultation/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=service&#038;p=11</guid>
+		<description></description><content:encoded><![CDATA[تشخيص وعلاج مشاكل البشرة والشعر مع خطة عناية مخصصة.]]></content:encoded>
+		<excerpt:encoded><![CDATA[تشخيص وعلاج مشاكل البشرة والشعر.]]></excerpt:encoded>
+		<wp:post_id>11</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>skin-consultation</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>service</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="dermatology"><![CDATA[الجلدية]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_duration</wp:meta_key><wp:meta_value><![CDATA[30]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_price</wp:meta_key><wp:meta_value><![CDATA[300]]></wp:meta_value></wp:postmeta>
+	</item>
+
+	<item>
+		<title>د. أحمد الشريف</title><link>https://example.com/doctor/ahmed-el-sherif/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=doctor&#038;p=12</guid>
+		<description></description><content:encoded><![CDATA[استشاري الباطنية والقلب، خبرة واسعة في تشخيص وعلاج أمراض الباطنية ومتابعة مرضى الضغط والسكر.]]></content:encoded>
+		<excerpt:encoded><![CDATA[استشاري الباطنية والقلب.]]></excerpt:encoded>
+		<wp:post_id>12</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>ahmed-el-sherif</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>doctor</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="internal"><![CDATA[الباطنية]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_doctor_specialty</wp:meta_key><wp:meta_value><![CDATA[استشاري الباطنية]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_working_days</wp:meta_key><wp:meta_value><![CDATA[السبت – الخميس]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_experience</wp:meta_key><wp:meta_value><![CDATA[15]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>د. سارة محمود</title><link>https://example.com/doctor/sara-mahmoud/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=doctor&#038;p=13</guid>
+		<description></description><content:encoded><![CDATA[أخصائية طب الأسنان، تهتم بصحة الفم والأسنان للأطفال والكبار بأسلوب هادئ ومطمئن.]]></content:encoded>
+		<excerpt:encoded><![CDATA[أخصائية طب الأسنان.]]></excerpt:encoded>
+		<wp:post_id>13</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>sara-mahmoud</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>doctor</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="dentistry"><![CDATA[طب الأسنان]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_doctor_specialty</wp:meta_key><wp:meta_value><![CDATA[أخصائية طب الأسنان]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_working_days</wp:meta_key><wp:meta_value><![CDATA[السبت – الخميس]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_experience</wp:meta_key><wp:meta_value><![CDATA[10]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>د. محمد حسن</title><link>https://example.com/doctor/mohamed-hassan/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=doctor&#038;p=14</guid>
+		<description></description><content:encoded><![CDATA[أخصائي طب الأطفال وحديثي الولادة، متابعة دقيقة لنمو الأطفال وتطعيماتهم.]]></content:encoded>
+		<excerpt:encoded><![CDATA[أخصائي طب الأطفال وحديثي الولادة.]]></excerpt:encoded>
+		<wp:post_id>14</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>mohamed-hassan</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>doctor</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="pediatrics"><![CDATA[طب الأطفال]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_doctor_specialty</wp:meta_key><wp:meta_value><![CDATA[أخصائي طب الأطفال]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_working_days</wp:meta_key><wp:meta_value><![CDATA[السبت – الخميس]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_experience</wp:meta_key><wp:meta_value><![CDATA[12]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>د. منى علي</title><link>https://example.com/doctor/mona-ali/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?post_type=doctor&#038;p=15</guid>
+		<description></description><content:encoded><![CDATA[أخصائية الجلدية والتجميل، علاج مشاكل البشرة والشعر بخطط عناية مخصصة لكل حالة.]]></content:encoded>
+		<excerpt:encoded><![CDATA[أخصائية الجلدية والتجميل.]]></excerpt:encoded>
+		<wp:post_id>15</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>mona-ali</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>doctor</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="specialty" nicename="dermatology"><![CDATA[الجلدية]]></category>
+		<wp:postmeta><wp:meta_key>_hajz_doctor_specialty</wp:meta_key><wp:meta_value><![CDATA[أخصائية الجلدية]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_working_days</wp:meta_key><wp:meta_value><![CDATA[السبت – الخميس]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_hajz_experience</wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+	</item>
+
+	<item>
+		<title>متى يجب أن تزور الطبيب؟ علامات لا تتجاهلها</title><link>https://example.com/visit-doctor-signs/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?p=16</guid>
+		<description></description><content:encoded><![CDATA[ألم مستمر، حمى لا تنخفض، ضيق في التنفس، أو إرهاق غير مبرر — كلها علامات تستدعي زيارة الطبيب دون تأجيل. الوقاية خير من العلاج، والكشف المبكر يختصر طريق الشفاء.]]></content:encoded>
+		<excerpt:encoded><![CDATA[علامات تستدعي زيارة الطبيب دون تأجيل.]]></excerpt:encoded>
+		<wp:post_id>16</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>open</wp:comment_status><wp:ping_status>open</wp:ping_status><wp:post_name>visit-doctor-signs</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="health-tips"><![CDATA[نصائح صحية]]></category>
+	</item>
+	<item>
+		<title>كيف تحافظ على صحة أسنانك؟ 5 عادات يومية</title><link>https://example.com/healthy-teeth-habits/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?p=17</guid>
+		<description></description><content:encoded><![CDATA[تنظيف الأسنان مرتين يومياً، استخدام خيط الأسنان، تقليل السكريات، وزيارة طبيب الأسنان كل ستة أشهر — عادات بسيطة تحمي ابتسامتك لسنوات.]]></content:encoded>
+		<excerpt:encoded><![CDATA[عادات بسيطة تحمي ابتسامتك لسنوات.]]></excerpt:encoded>
+		<wp:post_id>17</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>open</wp:comment_status><wp:ping_status>open</wp:ping_status><wp:post_name>healthy-teeth-habits</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="health-tips"><![CDATA[نصائح صحية]]></category>
+	</item>
+	<item>
+		<title>تغذية طفلك في السنوات الأولى: دليل مبسط</title><link>https://example.com/child-nutrition-guide/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?p=18</guid>
+		<description></description><content:encoded><![CDATA[الرضاعة الطبيعية، ثم إدخال الأطعمة تدريجياً، والتنويع بين الخضار والبروتين — أساس نمو صحي لطفلك. استشر طبيب الأطفال قبل أي تغيير في نظامه الغذائي.]]></content:encoded>
+		<excerpt:encoded><![CDATA[أساس نمو صحي لطفلك.]]></excerpt:encoded>
+		<wp:post_id>18</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>open</wp:comment_status><wp:ping_status>open</wp:ping_status><wp:post_name>child-nutrition-guide</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="health-tips"><![CDATA[نصائح صحية]]></category>
+	</item>
+	<item>
+		<title>الوقاية من أمراض الشتاء: نصائح عملية</title><link>https://example.com/winter-diseases-prevention/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?p=19</guid>
+		<description></description><content:encoded><![CDATA[غسل اليدين بانتظام، التهوية الجيدة، النوم الكافي، وشرب السوائل — خطوات بسيطة تقلل فرص الإصابة بنزلات البرد والإنفلونزا.]]></content:encoded>
+		<excerpt:encoded><![CDATA[خطوات بسيطة تقلل فرص الإصابة بنزلات البرد.]]></excerpt:encoded>
+		<wp:post_id>19</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>open</wp:comment_status><wp:ping_status>open</wp:ping_status><wp:post_name>winter-diseases-prevention</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type>post</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="health-tips"><![CDATA[نصائح صحية]]></category>
+	</item>
+
+	<item>
+		<title>الرئيسية</title><link>https://example.com/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?p=20</guid>
+		<description></description><content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>20</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>20</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>1</wp:menu_order><wp:post_type>nav_menu_item</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+		<wp:postmeta><wp:meta_key>_menu_item_type</wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_menu_item_parent</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object_id</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object</wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_target</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_classes</wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_xfn</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_url</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>الخدمات</title><link>https://example.com/services/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?p=21</guid>
+		<description></description><content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>21</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>21</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>2</wp:menu_order><wp:post_type>nav_menu_item</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+		<wp:postmeta><wp:meta_key>_menu_item_type</wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_menu_item_parent</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object_id</wp:meta_key><wp:meta_value><![CDATA[2]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object</wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_target</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_classes</wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_xfn</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_url</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>الأطباء</title><link>https://example.com/doctors/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?p=22</guid>
+		<description></description><content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>22</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>22</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>3</wp:menu_order><wp:post_type>nav_menu_item</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+		<wp:postmeta><wp:meta_key>_menu_item_type</wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_menu_item_parent</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object_id</wp:meta_key><wp:meta_value><![CDATA[3]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object</wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_target</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_classes</wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_xfn</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_url</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>الحجز</title><link>https://example.com/booking/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?p=23</guid>
+		<description></description><content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>23</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>23</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>4</wp:menu_order><wp:post_type>nav_menu_item</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+		<wp:postmeta><wp:meta_key>_menu_item_type</wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_menu_item_parent</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object_id</wp:meta_key><wp:meta_value><![CDATA[4]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object</wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_target</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_classes</wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_xfn</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_url</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>اتصل بنا</title><link>https://example.com/contact/</link><pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+		<dc:creator>admin</dc:creator><guid isPermaLink="false">https://example.com/?p=24</guid>
+		<description></description><content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>24</wp:post_id><wp:post_date>2026-12-06 00:00:00</wp:post_date><wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>24</wp:post_name><wp:status>publish</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>5</wp:menu_order><wp:post_type>nav_menu_item</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+		<wp:postmeta><wp:meta_key>_menu_item_type</wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_menu_item_parent</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object_id</wp:meta_key><wp:meta_value><![CDATA[5]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_object</wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_target</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_classes</wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_xfn</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key>_menu_item_url</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+	</item>
+
+</channel>
+</rss>

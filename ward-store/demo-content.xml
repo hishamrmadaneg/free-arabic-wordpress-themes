@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Ward Store — محتوى تجريبي (WXR 1.2) -->
+<!-- الاستيراد: لوحة التحكم ← أدوات ← استيراد ← WordPress ← اختر هذا الملف -->
+<!-- ملاحظة: محتوى تجريبي للعرض فقط — الأسعار بالجنيه المصري. -->
+<rss version="2.0"
+    xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+    <title>متجر ورد</title>
+    <link>https://example.com</link>
+    <description>متجر أزياء وتجميل — محتوى تجريبي</description>
+    <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <language>ar</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    <wp:base_site_url>https://example.com</wp:base_site_url>
+    <wp:base_blog_url>https://example.com</wp:base_blog_url>
+
+    <wp:author>
+        <wp:author_id>1</wp:author_id>
+        <wp:author_login><![CDATA[admin]]></wp:author_login>
+        <wp:author_email><![CDATA[hisham0rmadan@gmail.com]]></wp:author_email>
+        <wp:author_display_name><![CDATA[Hisham Ramadan]]></wp:author_display_name>
+        <wp:author_first_name><![CDATA[Hisham]]></wp:author_first_name>
+        <wp:author_last_name><![CDATA[Ramadan]]></wp:author_last_name>
+    </wp:author>
+
+    <!-- ======= تصنيفات المنتجات ======= -->
+    <wp:category>
+        <wp:term_id>1</wp:term_id>
+        <wp:category_nicename>fasateen</wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[فساتين]]></wp:cat_name>
+    </wp:category>
+    <wp:category>
+        <wp:term_id>2</wp:term_id>
+        <wp:category_nicename>otour</wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[عطور]]></wp:cat_name>
+    </wp:category>
+    <wp:category>
+        <wp:term_id>3</wp:term_id>
+        <wp:category_nicename>skin-care</wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[عناية بالبشرة]]></wp:cat_name>
+    </wp:category>
+    <wp:category>
+        <wp:term_id>4</wp:term_id>
+        <wp:category_nicename>accessories</wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[إكسسوارات]]></wp:cat_name>
+    </wp:category>
+
+    <!-- ======= تصنيفات المدونة ======= -->
+    <wp:category>
+        <wp:term_id>5</wp:term_id>
+        <wp:category_nicename>anaqa</wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[أناقة]]></wp:cat_name>
+    </wp:category>
+    <wp:category>
+        <wp:term_id>6</wp:term_id>
+        <wp:category_nicename>bashra</wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[عناية بالبشرة]]></wp:cat_name>
+    </wp:category>
+
+    <!-- ======= مواسم التشكيلات ======= -->
+    <wp:term>
+        <wp:term_id>11</wp:term_id>
+        <wp:term_taxonomy>season</wp:term_taxonomy>
+        <wp:term_slug>sayf</wp:term_slug>
+        <wp:term_name><![CDATA[صيف]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>12</wp:term_id>
+        <wp:term_taxonomy>season</wp:term_taxonomy>
+        <wp:term_slug>rabie</wp:term_slug>
+        <wp:term_name><![CDATA[ربيع]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>13</wp:term_id>
+        <wp:term_taxonomy>season</wp:term_taxonomy>
+        <wp:term_slug>shitaa</wp:term_slug>
+        <wp:term_name><![CDATA[شتاء]]></wp:term_name>
+    </wp:term>
+
+    <!-- ======= الصفحات ======= -->
+    <item>
+        <title>الرئيسية</title>
+        <link>https://example.com/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?page_id=10</guid>
+        <description></description>
+        <content:encoded><![CDATA[مرحباً بك في متجر ورد — أزياء نسائية وعطور وعناية بالبشرة. تفضلي بتصفح أحدث التشكيلات، والدفع عند الاستلام متاح.]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>10</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>home</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>المتجر</title>
+        <link>https://example.com/shop/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?page_id=11</guid>
+        <description></description>
+        <content:encoded><![CDATA[[woocommerce_shop]]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>11</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>shop</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <item>
+        <title>اتصل بنا</title>
+        <link>https://example.com/contact/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?page_id=12</guid>
+        <description></description>
+        <content:encoded><![CDATA[يسعدنا تواصلك معنا في أي وقت. راسلنا عبر واتساب أو البريد، وسنرد عليك بأسرع وقت. الدفع عند الاستلام متاح، والشحن مجاني للطلبات فوق 1000 جنيه.]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>12</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>contact</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>page</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+    </item>
+
+    <!-- ======= المنتجات (WooCommerce) ======= -->
+    <item>
+        <title>فستان صيفي وردي بأكمام واسعة</title>
+        <link>https://example.com/product/summer-dress/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=20</guid>
+        <description></description>
+        <content:encoded><![CDATA[فستان صيفي خفيف بقماش قطن ناعم، لون وردي هادئ، وأكمام واسعة مريحة. مناسب للخروجات النهارية والمناسبات العائلية. متوفر بمقاسات S و M و L و XL.]]></content:encoded>
+        <excerpt:encoded><![CDATA[فستان صيفي خفيف بقماش قطن ناعم ولون وردي هادئ.]]></excerpt:encoded>
+        <wp:post_id>20</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>summer-dress</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="fasateen"><![CDATA[فساتين]]></category>
+        <wp:postmeta><wp:meta_key>_sku</wp:meta_key><wp:meta_value><![CDATA[WARD-DRESS-001]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_regular_price</wp:meta_key><wp:meta_value><![CDATA[850]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_sale_price</wp:meta_key><wp:meta_value><![CDATA[650]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_price</wp:meta_key><wp:meta_value><![CDATA[650]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_stock_status</wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_visibility</wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_product_type</wp:meta_key><wp:meta_value><![CDATA[simple]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>عطر شرقي ثابت — زجاجة 100 مل</title>
+        <link>https://example.com/product/oriental-perfume/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=21</guid>
+        <description></description>
+        <content:encoded><![CDATA[عطر شرقي فاخر بنفحات العود والعنبر والورد، ثبات يدوم طوال اليوم. زجاجة أنيقة 100 مل، مثالية للمناسبات والسهرات. منتج أصلي 100%.]]></content:encoded>
+        <excerpt:encoded><![CDATA[عطر شرقي فاخر بالعود والعنبر والورد — ثبات طوال اليوم.]]></excerpt:encoded>
+        <wp:post_id>21</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>oriental-perfume</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="otour"><![CDATA[عطور]]></category>
+        <wp:postmeta><wp:meta_key>_sku</wp:meta_key><wp:meta_value><![CDATA[WARD-PERF-002]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_regular_price</wp:meta_key><wp:meta_value><![CDATA[1200]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_sale_price</wp:meta_key><wp:meta_value><![CDATA[950]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_price</wp:meta_key><wp:meta_value><![CDATA[950]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_stock_status</wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_visibility</wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_product_type</wp:meta_key><wp:meta_value><![CDATA[simple]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>سيروم فيتامين سي لبشرة مشرقة</title>
+        <link>https://example.com/product/vitamin-c-serum/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=22</guid>
+        <description></description>
+        <content:encoded><![CDATA[سيروم فيتامين سي بتركيز مناسب للاستخدام اليومي، يساعد على توحيد لون البشرة ومنحها إشراقة طبيعية. مناسب لجميع أنواع البشرة. عبوة 30 مل.]]></content:encoded>
+        <excerpt:encoded><![CDATA[سيروم فيتامين سي للاستخدام اليومي — إشراقة وتوحيد لون البشرة.]]></excerpt:encoded>
+        <wp:post_id>22</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>vitamin-c-serum</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="skin-care"><![CDATA[عناية بالبشرة]]></category>
+        <wp:postmeta><wp:meta_key>_sku</wp:meta_key><wp:meta_value><![CDATA[WARD-SKIN-003]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_regular_price</wp:meta_key><wp:meta_value><![CDATA[480]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_price</wp:meta_key><wp:meta_value><![CDATA[480]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_stock_status</wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_visibility</wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_product_type</wp:meta_key><wp:meta_value><![CDATA[simple]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>حقيبة يد جلد طبيعي — بيج</title>
+        <link>https://example.com/product/leather-bag/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=23</guid>
+        <description></description>
+        <content:encoded><![CDATA[حقيبة يد من الجلد الطبيعي بلون بيج أنيق، حجم عملي يناسب الاستخدام اليومي، بجيوب داخلية منظمة وحزام قابل للتعديل.]]></content:encoded>
+        <excerpt:encoded><![CDATA[حقيبة يد جلد طبيعي بلون بيج — عملية وأنيقة.]]></excerpt:encoded>
+        <wp:post_id>23</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>leather-bag</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="accessories"><![CDATA[إكسسوارات]]></category>
+        <wp:postmeta><wp:meta_key>_sku</wp:meta_key><wp:meta_value><![CDATA[WARD-BAG-004]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_regular_price</wp:meta_key><wp:meta_value><![CDATA[1100]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_sale_price</wp:meta_key><wp:meta_value><![CDATA[890]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_price</wp:meta_key><wp:meta_value><![CDATA[890]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_stock_status</wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_visibility</wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_product_type</wp:meta_key><wp:meta_value><![CDATA[simple]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>فستان سهرة ذهبي أنيق</title>
+        <link>https://example.com/product/evening-dress/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=24</guid>
+        <description></description>
+        <content:encoded><![CDATA[فستان سهرة بلمسة ذهبية راقية، قصّة انسيابية تبرز الأناقة في المناسبات والأفراح. قماش مريح وثبات ممتاز طوال السهرة.]]></content:encoded>
+        <excerpt:encoded><![CDATA[فستان سهرة ذهبي بقصّة انسيابية للمناسبات والأفراح.]]></excerpt:encoded>
+        <wp:post_id>24</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>evening-dress</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="fasateen"><![CDATA[فساتين]]></category>
+        <wp:postmeta><wp:meta_key>_sku</wp:meta_key><wp:meta_value><![CDATA[WARD-DRESS-005]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_regular_price</wp:meta_key><wp:meta_value><![CDATA[1450]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_price</wp:meta_key><wp:meta_value><![CDATA[1450]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_stock_status</wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_visibility</wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_product_type</wp:meta_key><wp:meta_value><![CDATA[simple]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>كريم مرطب يومي بالهيالورونيك</title>
+        <link>https://example.com/product/moisturizer/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=25</guid>
+        <description></description>
+        <content:encoded><![CDATA[كريم مرطب يومي خفيف سريع الامتصاص، غني بحمض الهيالورونيك، يمنح البشرة ترطيباً يدوم طوال اليوم دون ملمس دهني. مناسب للبشرة العادية والمختلطة.]]></content:encoded>
+        <excerpt:encoded><![CDATA[كريم مرطب يومي خفيف بالهيالورونيك — ترطيب يدوم طوال اليوم.]]></excerpt:encoded>
+        <wp:post_id>25</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>moisturizer</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="skin-care"><![CDATA[عناية بالبشرة]]></category>
+        <wp:postmeta><wp:meta_key>_sku</wp:meta_key><wp:meta_value><![CDATA[WARD-SKIN-006]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_regular_price</wp:meta_key><wp:meta_value><![CDATA[320]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_sale_price</wp:meta_key><wp:meta_value><![CDATA[260]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_price</wp:meta_key><wp:meta_value><![CDATA[260]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_stock_status</wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_visibility</wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_product_type</wp:meta_key><wp:meta_value><![CDATA[simple]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>عطر زهري نهاري — زجاجة 50 مل</title>
+        <link>https://example.com/product/floral-perfume/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=26</guid>
+        <description></description>
+        <content:encoded><![CDATA[عطر زهري خفيف ومنعش، مثالي للاستخدام اليومي وفي العمل. نفحات الياسمين والورد وزهر البرتقال في زجاجة أنيقة 50 مل.]]></content:encoded>
+        <excerpt:encoded><![CDATA[عطر زهري خفيف ومنعش للاستخدام اليومي.]]></excerpt:encoded>
+        <wp:post_id>26</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>floral-perfume</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="otour"><![CDATA[عطور]]></category>
+        <wp:postmeta><wp:meta_key>_sku</wp:meta_key><wp:meta_value><![CDATA[WARD-PERF-007]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_regular_price</wp:meta_key><wp:meta_value><![CDATA[680]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_price</wp:meta_key><wp:meta_value><![CDATA[680]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_stock_status</wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_visibility</wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_product_type</wp:meta_key><wp:meta_value><![CDATA[simple]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>سلسلة ذهبية رقيقة بحجر وردي</title>
+        <link>https://example.com/product/gold-necklace/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=product&#038;p=27</guid>
+        <description></description>
+        <content:encoded><![CDATA[سلسلة ذهبية رقيقة مطلية بالذهب بحجر وردي صغير، تكمل إطلالتك اليومية وإطلالات المناسبات. لا تسبب حساسية، وتحافظ على لمعانها مع العناية المناسبة.]]></content:encoded>
+        <excerpt:encoded><![CDATA[سلسلة ذهبية رقيقة بحجر وردي — لمسة تكمل إطلالتك.]]></excerpt:encoded>
+        <wp:post_id>27</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>gold-necklace</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>product</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="product_cat" nicename="accessories"><![CDATA[إكسسوارات]]></category>
+        <wp:postmeta><wp:meta_key>_sku</wp:meta_key><wp:meta_value><![CDATA[WARD-ACC-008]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_regular_price</wp:meta_key><wp:meta_value><![CDATA[540]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_sale_price</wp:meta_key><wp:meta_value><![CDATA[420]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_price</wp:meta_key><wp:meta_value><![CDATA[420]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_stock_status</wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_visibility</wp:meta_key><wp:meta_value><![CDATA[visible]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_product_type</wp:meta_key><wp:meta_value><![CDATA[simple]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <!-- ======= التشكيلات (Lookbook) ======= -->
+    <item>
+        <title>إطلالة ورد الصيف</title>
+        <link>https://example.com/collections/summer-rose/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=collection&#038;p=30</guid>
+        <description></description>
+        <content:encoded><![CDATA[تشكيلة صيفية كاملة: فساتين خفيفة بألوان وردية، عطر زهري منعش، وإكسسوارات ذهبية رقيقة. إطلالة واحدة تفتح النفس من الصباح للمساء.]]></content:encoded>
+        <excerpt:encoded><![CDATA[فساتين خفيفة بألوان وردية وعطر زهري — إطلالة صيف كاملة.]]></excerpt:encoded>
+        <wp:post_id>30</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>summer-rose</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>collection</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="season" nicename="sayf"><![CDATA[صيف]]></category>
+        <wp:postmeta><wp:meta_key>_ward_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_ward_color</wp:meta_key><wp:meta_value><![CDATA[#BE123C]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_ward_season_note</wp:meta_key><wp:meta_value><![CDATA[إصدار محدود]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>أناقة المساء</title>
+        <link>https://example.com/collections/evening-elegance/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=collection&#038;p=31</guid>
+        <description></description>
+        <content:encoded><![CDATA[تشكيلة مسائية راقية: فستان سهرة ذهبي، عطر شرقي ثابت، وسلسلة ذهبية رقيقة. كل ما تحتاجينه لسهرة لا تُنسى.]]></content:encoded>
+        <excerpt:encoded><![CDATA[فستان سهرة ذهبي وعطر شرقي — إطلالة سهرة راقية.]]></excerpt:encoded>
+        <wp:post_id>31</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>evening-elegance</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>collection</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="season" nicename="rabie"><![CDATA[ربيع]]></category>
+        <wp:postmeta><wp:meta_key>_ward_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_ward_color</wp:meta_key><wp:meta_value><![CDATA[#9D174D]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_ward_season_note</wp:meta_key><wp:meta_value><![CDATA[الأكثر طلباً]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>دفء الشتاء</title>
+        <link>https://example.com/collections/winter-warmth/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?post_type=collection&#038;p=32</guid>
+        <description></description>
+        <content:encoded><![CDATA[تشكيلة شتوية دافئة: قطع أنيقة بألوان دافئة، كريم مرطب يحمي بشرتك من الجفاف، وعطر شرقي يليق بأجواء الشتاء.]]></content:encoded>
+        <excerpt:encoded><![CDATA[قطع شتوية دافئة وعناية تحمي بشرتك من جفاف الشتاء.]]></excerpt:encoded>
+        <wp:post_id>32</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>winter-warmth</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>collection</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="season" nicename="shitaa"><![CDATA[شتاء]]></category>
+        <wp:postmeta><wp:meta_key>_ward_featured</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_ward_color</wp:meta_key><wp:meta_value><![CDATA[#78350F]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_ward_season_note</wp:meta_key><wp:meta_value><![CDATA[تشكيلة جديدة]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <!-- ======= مقالات المدونة ======= -->
+    <item>
+        <title>كيف تختارين الفستان المناسب لجسمك؟</title>
+        <link>https://example.com/how-to-choose-dress/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=40</guid>
+        <description></description>
+        <content:encoded><![CDATA[اختيار الفستان المناسب يبدأ من معرفة شكل جسمك. القصّة الانسيابية تناسب معظم الأجسام وتمنحك راحة وأناقة في الوقت نفسه. اختاري قماشاً خفيفاً في الصيف، وانتبهي لطول الفستان حسب المناسبة: قصير للخروجات النهارية، وطويل للسهرات. وأخيراً، جرّبي المقاس قبل الشراء أو راجعي جدول المقاسات بعناية.]]></content:encoded>
+        <excerpt:encoded><![CDATA[دليل سريع لاختيار الفستان المناسب لشكل جسمك والمناسبة.]]></excerpt:encoded>
+        <wp:post_id>40</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>open</wp:ping_status>
+        <wp:post_name>how-to-choose-dress</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>post</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="category" nicename="anaqa"><![CDATA[أناقة]]></category>
+    </item>
+
+    <item>
+        <title>روتين العناية بالبشرة في 5 خطوات</title>
+        <link>https://example.com/skincare-routine/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=41</guid>
+        <description></description>
+        <content:encoded><![CDATA[روتين بسيط يمنحك بشرة نضرة كل يوم: أولاً الغسول المناسب لنوع بشرتك، ثم التونر، ثم السيروم — ويفضل سيروم فيتامين سي صباحاً — وبعدها الكريم المرطب، وأخيراً واقي الشمس قبل الخروج. الاستمرار أهم من كثرة المنتجات: روتين بسيط تلتزمين به أفضل من عشرات المنتجات على الرف.]]></content:encoded>
+        <excerpt:encoded><![CDATA[خمس خطوات بسيطة لبشرة نضرة كل يوم.]]></excerpt:encoded>
+        <wp:post_id>41</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>open</wp:ping_status>
+        <wp:post_name>skincare-routine</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>post</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="category" nicename="bashra"><![CDATA[عناية بالبشرة]]></category>
+    </item>
+
+    <item>
+        <title>كيف تجعلين عطرك يدوم طوال اليوم؟</title>
+        <link>https://example.com/perfume-lasting/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=42</guid>
+        <description></description>
+        <content:encoded><![CDATA[لثبات أطول، ضعي العطر على بشرة مرطبة بعد الاستحمام مباشرة، وركزي على نقاط النبض: المعصم وخلف الأذن وعلى الرقبة. لا تفركي المعصمين ببعضهما بعد الرش، فهذا يكسر جزيئات العطر. وجرّبي رشة خفيفة على الملابس من مسافة بعيدة لثبات إضافي.]]></content:encoded>
+        <excerpt:encoded><![CDATA[حيل بسيطة لثبات عطرك من الصباح حتى المساء.]]></excerpt:encoded>
+        <wp:post_id>42</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>open</wp:ping_status>
+        <wp:post_name>perfume-lasting</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>post</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="category" nicename="anaqa"><![CDATA[أناقة]]></category>
+    </item>
+
+    <item>
+        <title>ألوان الموسم: كيف تنسقين الوردي مع الذهبي؟</title>
+        <link>https://example.com/pink-gold-styling/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=43</guid>
+        <description></description>
+        <content:encoded><![CDATA[الوردي مع الذهبي ثنائية لا تفشل أبداً. ابدئي بقطعة وردية أساسية — فستان أو بلوزة — وأضيفي لمسة ذهبية واحدة: سلسلة رقيقة أو حقيبة صغيرة أو حذاء بلمعة خفيفة. القاعدة الذهبية: لمسة ذهبية واحدة تكفي، حتى تبقى الإطلالة راقية لا مبالغاً فيها.]]></content:encoded>
+        <excerpt:encoded><![CDATA[ثنائية الوردي والذهبي: كيف تنسقينها بإطلالة راقية؟]]></excerpt:encoded>
+        <wp:post_id>43</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>open</wp:comment_status>
+        <wp:ping_status>open</wp:ping_status>
+        <wp:post_name>pink-gold-styling</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>post</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <category domain="category" nicename="anaqa"><![CDATA[أناقة]]></category>
+    </item>
+
+    <!-- ======= القوائم ======= -->
+    <wp:term>
+        <wp:term_id>50</wp:term_id>
+        <wp:term_taxonomy>nav_menu</wp:term_taxonomy>
+        <wp:term_slug>primary-menu</wp:term_slug>
+        <wp:term_name><![CDATA[القائمة الرئيسية]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+        <wp:term_id>51</wp:term_id>
+        <wp:term_taxonomy>nav_menu</wp:term_taxonomy>
+        <wp:term_slug>footer-menu</wp:term_slug>
+        <wp:term_name><![CDATA[قائمة التذييل]]></wp:term_name>
+    </wp:term>
+
+    <item>
+        <title>الرئيسية</title>
+        <link>https://example.com/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=60</guid>
+        <description></description>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>60</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>menu-home</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>1</wp:menu_order>
+        <wp:post_type>nav_menu_item</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <wp:postmeta><wp:meta_key>_menu_item_type</wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_menu_item_parent</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_object_id</wp:meta_key><wp:meta_value><![CDATA[10]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_object</wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_target</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_classes</wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_xfn</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_url</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>المتجر</title>
+        <link>https://example.com/shop/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=61</guid>
+        <description></description>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>61</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>menu-shop</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>2</wp:menu_order>
+        <wp:post_type>nav_menu_item</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <wp:postmeta><wp:meta_key>_menu_item_type</wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_menu_item_parent</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_object_id</wp:meta_key><wp:meta_value><![CDATA[11]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_object</wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_target</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_classes</wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_xfn</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_url</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+        <title>اتصل بنا</title>
+        <link>https://example.com/contact/</link>
+        <pubDate>Sat, 06 Dec 2026 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=62</guid>
+        <description></description>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>62</wp:post_id>
+        <wp:post_date>2026-12-06 00:00:00</wp:post_date>
+        <wp:post_date_gmt>2026-12-05 22:00:00</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>menu-contact</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>3</wp:menu_order>
+        <wp:post_type>nav_menu_item</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+        <wp:postmeta><wp:meta_key>_menu_item_type</wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_menu_item_parent</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_object_id</wp:meta_key><wp:meta_value><![CDATA[12]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_object</wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_target</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_classes</wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_xfn</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_menu_item_url</wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+    </item>
+
+</channel>
+</rss>

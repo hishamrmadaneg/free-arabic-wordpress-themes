@@ -1,0 +1,52 @@
+/*
+Theme Name: Khidma Pro
+Description: RTL stylesheet for Khidma Pro — explicit right-to-left overrides.
+Text Domain: khidma-pro
+*/
+
+/* Khidma Pro is RTL-first: the main stylesheet already uses logical
+   properties (margin-inline, padding-inline, inset-inline-start).
+   This file makes the RTL intent explicit and fixes the few places
+   where physical direction still matters. */
+
+body {
+  direction: rtl;
+  unicode-bidi: embed;
+  text-align: right;
+}
+
+/* Lists and content flow stay on the right. */
+ul, ol { padding-right: 1.4em; padding-left: 0; }
+
+/* The pricing toggle knob starts at the right (inline-start) and
+   slides left when yearly billing is active. */
+.toggle-switch::after { right: 4px; left: auto; }
+.toggle-switch.yearly::after { transform: translateX(-28px); }
+
+/* Popular ribbon stays centred; keep it centred in RTL too. */
+.popular-ribbon { right: 50%; left: auto; transform: translateX(50%); }
+
+/* Back-to-top sits at the bottom-left in RTL layouts (inline-start
+   is the right side, so place it explicitly on the left). */
+.back-to-top { right: auto; left: 24px; }
+
+/* Testimonial arrows: "next" points left in RTL. */
+.slider-arrow.next::before { content: "‹"; }
+.slider-arrow.prev::before { content: "›"; }
+
+/* Hero decorative circle mirrors to the left side. */
+.hero::after { right: auto; left: -120px; }
+
+/* Form fields and selects read right-to-left. */
+input, select, textarea { text-align: right; }
+input[type="email"], input[type="tel"], input[type="url"] { text-align: right; direction: rtl; }
+
+/* Blockquote / pull quotes get their accent border on the right. */
+blockquote { border-right: 4px solid #1D4ED8; border-left: 0; padding-right: 16px; padding-left: 0; }
+
+/* Pagination and breadcrumb separators flow right to left. */
+.breadcrumbs .sep { transform: scaleX(-1); display: inline-block; }
+
+/* Sub-menus open to the left in RTL. */
+.main-nav ul ul { right: 0; left: auto; }
+.main-nav ul ul ul { right: 100%; left: auto; }

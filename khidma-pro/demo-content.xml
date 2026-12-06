@@ -1,0 +1,949 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- WordPress eXtended RSS (WXR) — Khidma Pro demo content. Import via Tools > Import > WordPress. -->
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+  <title>شركة الأفق للخدمات الرقمية</title>
+  <link>https://example.com</link>
+  <description>محتوى تجريبي لقالب Khidma Pro</description>
+  <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+  <language>ar</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://example.com</wp:base_site_url>
+  <wp:base_blog_url>https://example.com</wp:base_blog_url>
+  <wp:author><wp:author_id>1</wp:author_id><wp:author_login>admin</wp:author_login><wp:author_email>admin@example.com</wp:author_email><wp:author_display_name>admin</wp:author_display_name><wp:author_first_name></wp:author_first_name><wp:author_last_name></wp:author_last_name></wp:author>
+  <wp:category><wp:term_id>1</wp:term_id><wp:category_nicename>general</wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[عام]]></wp:cat_name></wp:category>
+  <wp:term><wp:term_id>11</wp:term_id><wp:term_taxonomy>service_category</wp:term_taxonomy><wp:term_slug>design</wp:term_slug><wp:term_parent></wp:term_parent><wp:term_name><![CDATA[تصميم وتطوير]]></wp:term_name></wp:term>
+  <wp:term><wp:term_id>12</wp:term_id><wp:term_taxonomy>service_category</wp:term_taxonomy><wp:term_slug>marketing</wp:term_slug><wp:term_parent></wp:term_parent><wp:term_name><![CDATA[تسويق رقمي]]></wp:term_name></wp:term>
+  <wp:term><wp:term_id>13</wp:term_id><wp:term_taxonomy>service_category</wp:term_taxonomy><wp:term_slug>content</wp:term_slug><wp:term_parent></wp:term_parent><wp:term_name><![CDATA[محتوى وهوية]]></wp:term_name></wp:term>
+  <wp:term><wp:term_id>21</wp:term_id><wp:term_taxonomy>nav_menu</wp:term_taxonomy><wp:term_slug>main-menu</wp:term_slug><wp:term_parent></wp:term_parent><wp:term_name><![CDATA[القائمة الرئيسية]]></wp:term_name></wp:term>
+  <item>
+    <title>الرئيسية</title>
+    <link>https://example.com/?p=1</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=1</guid>
+    <description></description>
+    <content:encoded><![CDATA[هذه الصفحة الرئيسية لقالب Khidma Pro. تُعرض أقسامها من ملف front-page.php: الواجهة، الخدمات، خطوات العمل، باقات الأسعار، فريق العمل، آراء العملاء، الأسئلة الشائعة، نموذج طلب عرض السعر، وأحدث المقالات.]]></content:encoded>
+    <wp:post_id>1</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[home]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+  <item>
+    <title>خدماتنا</title>
+    <link>https://example.com/?p=2</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=2</guid>
+    <description></description>
+    <content:encoded><![CDATA[نقدّم حزمة متكاملة من الخدمات الرقمية: تصميم وتطوير المواقع، التسويق الرقمي، إدارة المحتوى، تحسين محركات البحث، الهوية البصرية، وإدارة المتاجر الإلكترونية. تصفّح الخدمات أدناه واطلب عرض سعر لأي خدمة.]]></content:encoded>
+    <wp:post_id>2</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[services]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+  <item>
+    <title>باقات الأسعار</title>
+    <link>https://example.com/?p=3</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=3</guid>
+    <description></description>
+    <content:encoded><![CDATA[باقات واضحة بدون تكاليف خفية. اختر الباقة المناسبة لحجم مشروعك، ويمكنك دائماً طلب عرض سعر مخصّص يناسب احتياجك.]]></content:encoded>
+    <wp:post_id>3</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[pricing]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+  <item>
+    <title>من نحن</title>
+    <link>https://example.com/?p=4</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=4</guid>
+    <description></description>
+    <content:encoded><![CDATA[شركة الأفق للخدمات الرقمية: فريق من المصممين والمطورين والمسوّقين نعمل معاً لنبني حضوراً رقمياً قوياً لعملائنا. نؤمن بالشفافية، بالجودة قبل الكمية، وبأن نجاح العميل هو نجاحنا. (محتوى تجريبي)]]></content:encoded>
+    <wp:post_id>4</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[about]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+  <item>
+    <title>تواصل معنا</title>
+    <link>https://example.com/?p=5</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=5</guid>
+    <description></description>
+    <content:encoded><![CDATA[يسعدنا سماعك. أرسل طلبك عبر نموذج عرض السعر، أو راسلنا مباشرة عبر واتساب أو البريد الإلكتروني، وسنرد عليك خلال يوم عمل واحد. [khidma_quote_form]]]></content:encoded>
+    <wp:post_id>5</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[contact]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-quote.php]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>تصميم وتطوير المواقع</title>
+    <link>https://example.com/?p=11</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=11</guid>
+    <description></description>
+    <content:encoded><![CDATA[نبدأ بفهم احتياجك، ثم نقدّم خطة واضحة وجدولاً زمنياً محدداً، ونسلّمك موقعاً سريعاً ومتجاوباً يعكس هوية علامتك ويحقق أهدافك.]]></content:encoded>
+    <excerpt:encoded><![CDATA[مواقع سريعة ومتجاوبة تعكس هوية علامتك وتحقق أهدافك.]]></excerpt:encoded>
+    <wp:post_id>11</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[service-11]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[service]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="service_category" nicename="design"><![CDATA[تصميم وتطوير]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_icon]]></wp:meta_key>
+      <wp:meta_value><![CDATA[💻]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_short]]></wp:meta_key>
+      <wp:meta_value><![CDATA[مواقع سريعة ومتجاوبة تعكس هوية علامتك وتحقق أهدافك.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_price]]></wp:meta_key>
+      <wp:meta_value><![CDATA[4500]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_featured]]></wp:meta_key>
+      <wp:meta_value><![CDATA[1]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>التسويق الرقمي والإعلانات</title>
+    <link>https://example.com/?p=12</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=12</guid>
+    <description></description>
+    <content:encoded><![CDATA[حملات مدروسة على منصات التواصل ومحركات البحث بعائد واضح، مع تقارير شهرية تشرح أين ذهب كل جنيه.]]></content:encoded>
+    <excerpt:encoded><![CDATA[حملات مدروسة على منصات التواصل ومحركات البحث بعائد واضح.]]></excerpt:encoded>
+    <wp:post_id>12</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[service-12]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[service]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="service_category" nicename="marketing"><![CDATA[تسويق رقمي]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_icon]]></wp:meta_key>
+      <wp:meta_value><![CDATA[📣]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_short]]></wp:meta_key>
+      <wp:meta_value><![CDATA[حملات مدروسة على منصات التواصل ومحركات البحث بعائد واضح.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_price]]></wp:meta_key>
+      <wp:meta_value><![CDATA[6000]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_featured]]></wp:meta_key>
+      <wp:meta_value><![CDATA[1]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>إدارة المحتوى والسوشيال ميديا</title>
+    <link>https://example.com/?p=13</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=13</guid>
+    <description></description>
+    <content:encoded><![CDATA[محتوى منتظم وخطط نشر تبني جمهوراً يتفاعل مع علامتك، من كتابة المنشورات إلى جدولة النشر والردود.]]></content:encoded>
+    <excerpt:encoded><![CDATA[محتوى منتظم وخطط نشر تبني جمهوراً يتفاعل مع علامتك.]]></excerpt:encoded>
+    <wp:post_id>13</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[service-13]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[service]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="service_category" nicename="content"><![CDATA[محتوى وهوية]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_icon]]></wp:meta_key>
+      <wp:meta_value><![CDATA[✍️]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_short]]></wp:meta_key>
+      <wp:meta_value><![CDATA[محتوى منتظم وخطط نشر تبني جمهوراً يتفاعل مع علامتك.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_price]]></wp:meta_key>
+      <wp:meta_value><![CDATA[3500]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_featured]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>تحسين محركات البحث (SEO)</title>
+    <link>https://example.com/?p=14</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=14</guid>
+    <description></description>
+    <content:encoded><![CDATA[ظهور أقوى في نتائج البحث وزيارات مستمرة من عملاء يبحثون بالفعل عما تقدّمه.]]></content:encoded>
+    <excerpt:encoded><![CDATA[ظهور أقوى في نتائج البحث وزيارات مستمرة من عملاء مهتمين.]]></excerpt:encoded>
+    <wp:post_id>14</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[service-14]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[service]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="service_category" nicename="marketing"><![CDATA[تسويق رقمي]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_icon]]></wp:meta_key>
+      <wp:meta_value><![CDATA[🔍]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_short]]></wp:meta_key>
+      <wp:meta_value><![CDATA[ظهور أقوى في نتائج البحث وزيارات مستمرة من عملاء مهتمين.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_price]]></wp:meta_key>
+      <wp:meta_value><![CDATA[5000]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_featured]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>الهوية البصرية والتصميم</title>
+    <link>https://example.com/?p=15</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=15</guid>
+    <description></description>
+    <content:encoded><![CDATA[شعار وهوية بصرية متكاملة تميّز علامتك في كل مكان، من بطاقات العمل إلى منشورات التواصل.]]></content:encoded>
+    <excerpt:encoded><![CDATA[شعار وهوية بصرية متكاملة تميّز علامتك في كل مكان.]]></excerpt:encoded>
+    <wp:post_id>15</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[service-15]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[service]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="service_category" nicename="content"><![CDATA[محتوى وهوية]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_icon]]></wp:meta_key>
+      <wp:meta_value><![CDATA[🎨]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_short]]></wp:meta_key>
+      <wp:meta_value><![CDATA[شعار وهوية بصرية متكاملة تميّز علامتك في كل مكان.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_price]]></wp:meta_key>
+      <wp:meta_value><![CDATA[4000]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_featured]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>المتاجر الإلكترونية</title>
+    <link>https://example.com/?p=16</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=16</guid>
+    <description></description>
+    <content:encoded><![CDATA[متجر متكامل ببوابات دفع وشحن يسهّل البيع على مدار الساعة، مع لوحة تحكم سهلة لإدارة المنتجات والطلبات.]]></content:encoded>
+    <excerpt:encoded><![CDATA[متجر متكامل ببوابات دفع وشحن يسهّل البيع على مدار الساعة.]]></excerpt:encoded>
+    <wp:post_id>16</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[service-16]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[service]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="service_category" nicename="design"><![CDATA[تصميم وتطوير]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_icon]]></wp:meta_key>
+      <wp:meta_value><![CDATA[🛒]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_short]]></wp:meta_key>
+      <wp:meta_value><![CDATA[متجر متكامل ببوابات دفع وشحن يسهّل البيع على مدار الساعة.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_price]]></wp:meta_key>
+      <wp:meta_value><![CDATA[9000]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_service_featured]]></wp:meta_key>
+      <wp:meta_value><![CDATA[1]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>الانطلاقة</title>
+    <link>https://example.com/?p=21</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=21</guid>
+    <description></description>
+    <content:encoded><![CDATA[باقة الانطلاقة مصممة لتناسب مرحلة بدء مشروعك، مع إمكانية الترقية في أي وقت.]]></content:encoded>
+    <wp:post_id>21</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[plan-21]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[pricing_plan]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_price]]></wp:meta_key>
+      <wp:meta_value><![CDATA[2500]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_period]]></wp:meta_key>
+      <wp:meta_value><![CDATA[monthly]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_features]]></wp:meta_key>
+      <wp:meta_value><![CDATA[موقع تعريفي من 5 صفحات
+تصميم متجاوب مع الجوال
+ربط وسائل التواصل
+دعم فني لمدة شهر]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_popular]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_cta_text]]></wp:meta_key>
+      <wp:meta_value><![CDATA[اختر هذه الباقة]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_cta_url]]></wp:meta_key>
+      <wp:meta_value><![CDATA[#quote]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>النمو</title>
+    <link>https://example.com/?p=22</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=22</guid>
+    <description></description>
+    <content:encoded><![CDATA[باقة النمو مصممة لتناسب مرحلة نمو مشروعك، مع إمكانية الترقية في أي وقت.]]></content:encoded>
+    <wp:post_id>22</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[plan-22]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[pricing_plan]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_price]]></wp:meta_key>
+      <wp:meta_value><![CDATA[5500]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_period]]></wp:meta_key>
+      <wp:meta_value><![CDATA[monthly]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_features]]></wp:meta_key>
+      <wp:meta_value><![CDATA[كل مزايا باقة الانطلاقة
+إدارة محتوى وسوشيال ميديا
+تحسين محركات بحث أساسي
+تقرير أداء شهري
+دعم فني ذو أولوية]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_popular]]></wp:meta_key>
+      <wp:meta_value><![CDATA[1]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_cta_text]]></wp:meta_key>
+      <wp:meta_value><![CDATA[اختر هذه الباقة]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_cta_url]]></wp:meta_key>
+      <wp:meta_value><![CDATA[#quote]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>الاحترافية</title>
+    <link>https://example.com/?p=23</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=23</guid>
+    <description></description>
+    <content:encoded><![CDATA[باقة الاحترافية مصممة للمشاريع الجادة التي تريد حضوراً رقمياً متكاملاً.]]></content:encoded>
+    <wp:post_id>23</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[plan-23]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[pricing_plan]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_price]]></wp:meta_key>
+      <wp:meta_value><![CDATA[12000]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_period]]></wp:meta_key>
+      <wp:meta_value><![CDATA[monthly]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_features]]></wp:meta_key>
+      <wp:meta_value><![CDATA[كل مزايا باقة النمو
+متجر إلكتروني متكامل
+حملات إعلانية مدارة
+مدير حساب مخصص
+تقارير أسبوعية مفصلة]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_popular]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_cta_text]]></wp:meta_key>
+      <wp:meta_value><![CDATA[تواصل معنا]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_plan_cta_url]]></wp:meta_key>
+      <wp:meta_value><![CDATA[#quote]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>أحمد سامي</title>
+    <link>https://example.com/?p=31</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=31</guid>
+    <description></description>
+    <content:encoded><![CDATA[أحمد سامي — مدير المشاريع ضمن فريق شركة الأفق للخدمات الرقمية. (محتوى تجريبي)]]></content:encoded>
+    <wp:post_id>31</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[team-31]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[team_member]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_team_role]]></wp:meta_key>
+      <wp:meta_value><![CDATA[مدير المشاريع]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_team_linkedin]]></wp:meta_key>
+      <wp:meta_value><![CDATA[https://linkedin.com/in/hishamrmadan]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>سارة محمود</title>
+    <link>https://example.com/?p=32</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=32</guid>
+    <description></description>
+    <content:encoded><![CDATA[سارة محمود — مصممة واجهات وتجربة مستخدم ضمن فريق شركة الأفق للخدمات الرقمية. (محتوى تجريبي)]]></content:encoded>
+    <wp:post_id>32</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[team-32]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[team_member]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_team_role]]></wp:meta_key>
+      <wp:meta_value><![CDATA[مصممة واجهات وتجربة مستخدم]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_team_linkedin]]></wp:meta_key>
+      <wp:meta_value><![CDATA[https://linkedin.com/in/hishamrmadan]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>محمد علي</title>
+    <link>https://example.com/?p=33</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=33</guid>
+    <description></description>
+    <content:encoded><![CDATA[محمد علي — مطوّر ووردبريس ضمن فريق شركة الأفق للخدمات الرقمية. (محتوى تجريبي)]]></content:encoded>
+    <wp:post_id>33</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[team-33]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[team_member]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_team_role]]></wp:meta_key>
+      <wp:meta_value><![CDATA[مطوّر ووردبريس]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_team_linkedin]]></wp:meta_key>
+      <wp:meta_value><![CDATA[https://linkedin.com/in/hishamrmadan]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>ليلى حسن</title>
+    <link>https://example.com/?p=34</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=34</guid>
+    <description></description>
+    <content:encoded><![CDATA[ليلى حسن — أخصائية تسويق رقمي ضمن فريق شركة الأفق للخدمات الرقمية. (محتوى تجريبي)]]></content:encoded>
+    <wp:post_id>34</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[team-34]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[team_member]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_team_role]]></wp:meta_key>
+      <wp:meta_value><![CDATA[أخصائية تسويق رقمي]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_khidma_team_linkedin]]></wp:meta_key>
+      <wp:meta_value><![CDATA[https://linkedin.com/in/hishamrmadan]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>كيف تختار شركة تطوير مواقع مناسبة لمشروعك؟</title>
+    <link>https://example.com/?p=41</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=41</guid>
+    <description></description>
+    <content:encoded><![CDATA[اختيار شركة تطوير المواقع قرار يؤثر في حضورك الرقمي لسنوات. ابدأ بتحديد هدف الموقع، ثم راجع أعمال الشركة السابقة، واسأل عن جدول التسليم والدعم بعد الإطلاق، وقارن العروض على أساس القيمة لا السعر وحده.]]></content:encoded>
+    <wp:post_id>41</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[open]]></wp:ping_status>
+    <wp:post_name><![CDATA[post-41]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="general"><![CDATA[عام]]></category>
+  </item>
+  <item>
+    <title>5 أخطاء شائعة في التسويق الرقمي وكيف تتجنبها</title>
+    <link>https://example.com/?p=42</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=42</guid>
+    <description></description>
+    <content:encoded><![CDATA[كثير من الحملات تفشل لأسباب متكررة: استهداف غير واضح، ورسالة واحدة للجميع، وإهمال قياس النتائج، والتوقف المبكر قبل ظهور الأثر. في هذا المقال نشرح كل خطأ وكيف تتجنبه بخطوات عملية.]]></content:encoded>
+    <wp:post_id>42</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[open]]></wp:ping_status>
+    <wp:post_name><![CDATA[post-42]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="general"><![CDATA[عام]]></category>
+  </item>
+  <item>
+    <title>لماذا يحتاج موقعك إلى تحسين محركات البحث؟</title>
+    <link>https://example.com/?p=43</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=43</guid>
+    <description></description>
+    <content:encoded><![CDATA[تحسين محركات البحث يجلب زيارات مستمرة من أشخاص يبحثون بالفعل عما تقدّمه. نستعرض أساسيات السيو: سرعة الموقع، المحتوى المفيد، الروابط الداخلية، وتجربة الجوال.]]></content:encoded>
+    <wp:post_id>43</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[open]]></wp:ping_status>
+    <wp:post_name><![CDATA[post-43]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="general"><![CDATA[عام]]></category>
+  </item>
+  <item>
+    <title>دليل سريع: من الفكرة إلى إطلاق متجرك الإلكتروني</title>
+    <link>https://example.com/?p=44</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=44</guid>
+    <description></description>
+    <content:encoded><![CDATA[إطلاق متجر إلكتروني ناجح يبدأ باختيار المنتجات والمنصة المناسبة، ثم تجهيز صور وأوصاف واضحة، وربط الدفع والشحن، واختبار تجربة الشراء كاملة قبل الإعلان عن الافتتاح.]]></content:encoded>
+    <wp:post_id>44</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[open]]></wp:ping_status>
+    <wp:post_name><![CDATA[post-44]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="general"><![CDATA[عام]]></category>
+  </item>
+  <item>
+    <title>الرئيسية</title>
+    <link>https://example.com/?p=51</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=51</guid>
+    <description></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <wp:post_id>51</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[menu-item-51]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>1</wp:menu_order>
+    <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+      <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[1]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type_label]]></wp:meta_key>
+      <wp:meta_value><![CDATA[صفحة]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+      <wp:meta_value><![CDATA[]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>خدماتنا</title>
+    <link>https://example.com/?p=52</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=52</guid>
+    <description></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <wp:post_id>52</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[menu-item-52]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>2</wp:menu_order>
+    <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+      <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[2]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type_label]]></wp:meta_key>
+      <wp:meta_value><![CDATA[صفحة]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+      <wp:meta_value><![CDATA[]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>باقات الأسعار</title>
+    <link>https://example.com/?p=53</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=53</guid>
+    <description></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <wp:post_id>53</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[menu-item-53]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>3</wp:menu_order>
+    <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+      <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[3]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type_label]]></wp:meta_key>
+      <wp:meta_value><![CDATA[صفحة]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+      <wp:meta_value><![CDATA[]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>من نحن</title>
+    <link>https://example.com/?p=54</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=54</guid>
+    <description></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <wp:post_id>54</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[menu-item-54]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>4</wp:menu_order>
+    <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+      <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[4]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type_label]]></wp:meta_key>
+      <wp:meta_value><![CDATA[صفحة]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+      <wp:meta_value><![CDATA[]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>تواصل معنا</title>
+    <link>https://example.com/?p=55</link>
+    <pubDate>Sat, 06 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://example.com/?p=55</guid>
+    <description></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <wp:post_id>55</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-06 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-06 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[menu-item-55]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>5</wp:menu_order>
+    <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="nav_menu" nicename="main-menu"><![CDATA[القائمة الرئيسية]]></category>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+      <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+      <wp:meta_value><![CDATA[0]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[5]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_type_label]]></wp:meta_key>
+      <wp:meta_value><![CDATA[صفحة]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+      <wp:meta_value><![CDATA[]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+</channel>
+</rss>

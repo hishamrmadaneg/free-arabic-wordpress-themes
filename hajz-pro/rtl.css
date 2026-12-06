@@ -1,0 +1,64 @@
+/*
+Theme Name: Hajz Pro
+Description: أنماط الاتجاه من اليمين إلى اليسار (RTL) لقالب حجز برو. يُحمَّل تلقائياً عندما تكون لغة الموقع عربية أو أي لغة RTL.
+Version: 1.0
+Text Domain: hajz-pro
+*/
+
+/* ============================================================
+   Hajz Pro — rtl.css
+   القالب مبني RTL-first في style.css، وهذا الملف يضيف
+   تحسينات وضمانات إضافية لبيئات RTL.
+   ============================================================ */
+
+body {
+  direction: rtl;
+  unicode-bidi: embed;
+  text-align: right;
+}
+
+/* القوائم والتنقل */
+.main-navigation ul { flex-direction: row; }
+.main-navigation .sub-menu {
+  right: 0;
+  left: auto;
+  text-align: right;
+}
+.main-navigation ul ul { right: 100%; left: auto; }
+
+/* النماذج: محاذاة الحقول والرسائل */
+input, select, textarea { text-align: right; }
+input[type="date"], input[type="time"], input[type="tel"], input[type="email"] { text-align: right; }
+.booking-ref { direction: ltr; unicode-bidi: embed; }
+
+/* الأيقونات والأسهم: عكس اتجاه الأسهم الأفقية */
+.slider-arrow.prev::before { content: "‹"; }
+.slider-arrow.next::before { content: "›"; }
+.post-navigation .nav-previous a::before { content: "← "; }
+.post-navigation .nav-next a::before { content: ""; }
+.post-navigation .nav-next a::after { content: " →"; }
+
+/* الجداول */
+.hours-table th, .hours-table td { text-align: right; }
+.wp-block-table td, .wp-block-table th { text-align: right; }
+
+/* الاقتباسات والتعليقات */
+blockquote { border-right: 4px solid #0D9488; border-left: none; padding-right: 1.2em; padding-left: 0; margin-right: 0; }
+.comment-list .children { padding-right: 2rem; padding-left: 0; margin-right: 0; }
+.comment-author .avatar { float: right; margin-left: .8rem; margin-right: 0; }
+
+/* زر العودة للأعلى في RTL: يبقى في الزاوية السفلية اليسرى */
+.back-to-top { right: auto; left: 24px; }
+
+/* الشريط الجانبي */
+.widget_search .search-submit { margin-right: .5rem; margin-left: 0; }
+
+/* تصحيح اتجاه الأرقام والأسعار */
+.service-price, .doctor-exp, .post-meta time { unicode-bidi: plaintext; }
+
+/* قائمة الأسئلة الشائعة */
+.faq-question { text-align: right; }
+
+/* التذييل */
+.site-footer { text-align: right; }
+.footer-bottom { text-align: center; }
